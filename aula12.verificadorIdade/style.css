@@ -1,0 +1,57 @@
+body {
+    background-color: rgba(156, 151, 118, 0.956) ;
+    font: normal 14pt Arial;    
+    text-align: center;
+}
+
+
+section {
+    background: rgb(194, 192, 154);
+    line-height: 1.5;
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.597);
+}
+
+.btn {
+    background: #916335;
+    color: rgb(231, 169, 13);
+    font-size: 20px;
+    font-weight: bolder;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.519);     
+}
+
+.btn:hover {
+    transform: translateY(-2px) scale(1.03);    
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+#txtano {
+    width: 100px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #916335;
+    font-size: 15px;
+    text-align: center;
+}
+
+#foto {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding: 3px;
+    background: #916335;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.519);
+    margin-top: 20px;    
+}
+
+footer {
+    font-style: italic;    
+}
